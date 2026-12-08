@@ -1,0 +1,14 @@
+jax[cuda12] == 0.6.0  # Use `jax == 0.6.0` for a CPU-only setup.
+flax == 0.10.5
+optax == 0.2.4
+distrax == 0.1.5
+ml_collections == 1.1.0
+absl-py == 2.2.2
+ogbench == 1.1.2
+gymnasium == 1.1.1
+numpy == 2.2.5
+matplotlib == 3.10.9
+pillow == 11.2.1
+tqdm == 4.67.1
+wandb == 0.19.9
+moviepy == 2.2.1  # For logging evaluation videos (--video_episodes).
